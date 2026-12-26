@@ -1,4 +1,4 @@
-// Home.jsx
+
 import { Link } from 'react-router';
 import styles from './Home.module.css';
 

@@ -1,4 +1,4 @@
-// Products.jsx
+
 import { products } from '../../data/Products';
 import ProductCard from '../../components/ProductCard/ProductCard';
 import styles from './Products.module.css';
